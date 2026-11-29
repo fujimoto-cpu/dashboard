@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "weather": {
-    "desc": "Patchy rain nearby",
+    "desc": "Clear ",
     "temp": "14",
-    "icon": "🌧"
+    "icon": "☀️"
   },
   "letter": {
-    "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
-    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はPatchy rain nearby、14度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Casablanca</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /)/)\n( ≧ ▽≦)\n⊃  🎶",
+    "html": "<p class='letter-greeting'>ゆりこ、おはよ！</p><p class='letter-text'>今日はClear 、14度。<br>月曜だね。今週の3つ、決めにいこ。/monday 待ってるよ。<br>今日の倉庫から：<strong>AMBUSH</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Casablanca",
-    "tagline": "パリとモロッコの間に浮かぶ、享楽的ラグジュアリー。Charaf Tajerが2018年に創設したCasablancaは、Art Deco・テニスコート・シルクプリントという独自の美学で、ラグジュアリーメンズウェアの新しい地平を切り拓いた。",
-    "insight": "コラボを「エントリー層獲得」のインフラとして使う",
+    "name": "AMBUSH",
+    "tagline": "東京を拠点に、Yoon Ahn と VERBAL が 2008 年に設立。大胆なオーバーサイズジュエリーから全身アパレルへと拡張し、Dior MenとNikeのコンサルタントとして高級ファッション界にまで橋渡しした、音楽×ジュエリー×ストリートの交差点。",
+    "insight": "Insight 01",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/casablanca-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/ambush-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -1247,6 +1247,15 @@ window.CORIN_DATA = {
   ],
   "recent_html": [
     {
+      "date": "2026-11-30",
+      "title": "古いHDDの片づけ",
+      "wiki": "2026-11-30_古いHDDの片づけ_v1",
+      "category": "🎨 ブランド分析・トレンド（notes/） 40本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/2026-11-30_古いHDDの片づけ_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/2026-11-30_古いHDDの片づけ_v1.html",
+      "has_md": true
+    },
+    {
       "date": "2026-11-26",
       "title": "TRIBE契約書 図解つき",
       "wiki": "2026-11-26_TRIBE契約書_図解つき本文_v1",
@@ -1415,15 +1424,6 @@ window.CORIN_DATA = {
       "category": "📁 案件ドラフト（_ai-drafts/） 88本",
       "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-daily-check-panel_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-daily-check-panel_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-07",
-      "title": "MEADOW. 会社PCのMDをAIが見に行く",
-      "wiki": "meadow-life-studio-preview_v8",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_記憶と未来をつなぐ構想/meadow-life-studio-preview_v8.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_記憶と未来をつなぐ構想/meadow-life-studio-preview_v8.html",
       "has_md": false
     }
   ],
