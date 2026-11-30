@@ -2,12 +2,12 @@ window.CORIN_DATA = {
   "date": "2026-11-30",
   "weather": {
     "desc": "Sunny",
-    "temp": "14",
+    "temp": "16",
     "icon": "☀️"
   },
   "letter": {
-    "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
-    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はSunny、14度。<br>月曜だね。今週の3つ、決めにいこ。/monday 待ってるよ。<br>今日の倉庫から：<strong>APOTHEKE FRAGRANCE</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /) /)\n(  • •)\n⊃ 🍵",
+    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はSunny、16度。<br>月曜だね。今週の3つ、決めにいこ。/monday 待ってるよ。<br>今日の倉庫から：<strong>Stüssy</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "APOTHEKE FRAGRANCE",
-    "tagline": "千葉のアトリエで全てを手作りする日本のクラフトフレグランスブランド。古来の日本の感性と現代デザインを橋渡しし、お香で「家に置いてオシャレ」を再定義した。",
-    "insight": "INSIGHT 01",
+    "name": "Stüssy",
+    "tagline": "サーフボードに書いたサインが、40年以上続く世界最古のストリートウェアブランドになった。独立系・非上場を貫き、コミュニティを核に成長し続けるOGの解剖。",
+    "insight": "Dior × Stüssy — ラグジュアリーへの格上げとしてのコラボ設計",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/apotheke-fragrance-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/stussy-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -47,18 +47,18 @@ window.CORIN_DATA = {
   "daily_photo": null,
   "library": [
     {
+      "name": "literature",
+      "description": "Literature Notes reader",
+      "url": "https://fujimoto-cpu.github.io/literature/",
+      "icon": "📚",
+      "pushed_at": "2026-11-29T23:40:28Z"
+    },
+    {
       "name": "recipes",
       "description": "",
       "url": "https://fujimoto-cpu.github.io/recipes/",
       "icon": "📄",
       "pushed_at": "2026-11-27T21:55:47Z"
-    },
-    {
-      "name": "literature",
-      "description": "Literature Notes reader",
-      "url": "https://fujimoto-cpu.github.io/literature/",
-      "icon": "📚",
-      "pushed_at": "2026-11-25T19:42:21Z"
     },
     {
       "name": "tokyo-map",
@@ -1248,6 +1248,15 @@ window.CORIN_DATA = {
   "recent_html": [
     {
       "date": "2026-11-30",
+      "title": "Claudeに2つのGmailをつなぐ",
+      "wiki": "2026-11-30_Claudeに2つのGmailをつなぐ方法_v1",
+      "category": "🤖 CORIN出力（outputs/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
+      "has_md": true
+    },
+    {
+      "date": "2026-11-30",
       "title": "古いHDDの片づけ",
       "wiki": "2026-11-30_古いHDDの片づけ_v2",
       "category": "🎨 ブランド分析・トレンド（notes/） 40本",
@@ -1259,7 +1268,7 @@ window.CORIN_DATA = {
       "date": "2026-11-26",
       "title": "TRIBE契約書 図解つき",
       "wiki": "2026-11-26_TRIBE契約書_図解つき本文_v1",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-26_TRIBE契約書_図解つき本文_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-26_TRIBE契約書_図解つき本文_v1.html",
       "has_md": true
@@ -1268,7 +1277,7 @@ window.CORIN_DATA = {
       "date": "2026-11-24",
       "title": "TRIBE契約書まとめ",
       "wiki": "2026-11-24_TRIBE契約書まとめ_v1",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-24_TRIBE契約書まとめ_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-24_TRIBE契約書まとめ_v1.html",
       "has_md": true
@@ -1322,7 +1331,7 @@ window.CORIN_DATA = {
       "date": "2026-11-20",
       "title": "TRIBE 高井さんの実績",
       "wiki": "tribe_send_v2_template",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_send_v2_template.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_send_v2_template.html",
       "has_md": false
@@ -1340,7 +1349,7 @@ window.CORIN_DATA = {
       "date": "2026-11-16",
       "title": "TRIBE 高井さん 調査報告",
       "wiki": "tribe_v2_template",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_v2_template.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_v2_template.html",
       "has_md": false
@@ -1349,7 +1358,7 @@ window.CORIN_DATA = {
       "date": "2026-11-16",
       "title": "Chat・Work・Codex の違い",
       "wiki": "2026-11-16_ChatGPTのChat・Work・Codex比較_v1",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-16_ChatGPTのChat・Work・Codex比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-16_ChatGPTのChat・Work・Codex比較_v1.html",
       "has_md": true
@@ -1376,7 +1385,7 @@ window.CORIN_DATA = {
       "date": "2026-11-11",
       "title": "Claude全社使用量 4月〜10月",
       "wiki": "2026-11-11_Claude全社使用量レポート_2026年4月から10月_v2",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-11_Claude全社使用量レポート_2026年4月から10月_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-11_Claude全社使用量レポート_2026年4月から10月_v2.html",
       "has_md": true
@@ -1385,7 +1394,7 @@ window.CORIN_DATA = {
       "date": "2026-11-10",
       "title": "Claude全社使用量 9月・10月",
       "wiki": "2026-11-10_Claude全社使用量レポート_2026年9月10月_v2",
-      "category": "🤖 CORIN出力（outputs/） 258本",
+      "category": "🤖 CORIN出力（outputs/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-10_Claude全社使用量レポート_2026年9月10月_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-10_Claude全社使用量レポート_2026年9月10月_v2.html",
       "has_md": true
@@ -1415,15 +1424,6 @@ window.CORIN_DATA = {
       "category": "📁 案件ドラフト（_ai-drafts/） 88本",
       "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-capture-preview_v6.html",
       "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-capture-preview_v6.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-07",
-      "title": "meadow-daily-check-panel_v1",
-      "wiki": "meadow-daily-check-panel_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-daily-check-panel_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-daily-check-panel_v1.html",
       "has_md": false
     }
   ],
