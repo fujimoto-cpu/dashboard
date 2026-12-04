@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-11-30",
+  "date": "2026-12-05",
   "weather": {
-    "desc": "Sunny",
-    "temp": "16",
+    "desc": "Clear ",
+    "temp": "18",
     "icon": "☀️"
   },
   "letter": {
-    "ascii": " /) /)\n(  • •)\n⊃ 🍵",
-    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はSunny、16度。<br>月曜だね。今週の3つ、決めにいこ。/monday 待ってるよ。<br>今日の倉庫から：<strong>Stüssy</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
+    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はClear 、18度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Sporty &amp; Rich</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Stüssy",
-    "tagline": "サーフボードに書いたサインが、40年以上続く世界最古のストリートウェアブランドになった。独立系・非上場を貫き、コミュニティを核に成長し続けるOGの解剖。",
-    "insight": "Dior × Stüssy — ラグジュアリーへの格上げとしてのコラボ設計",
+    "name": "Sporty &amp; Rich",
+    "tagline": "70年代テニスクラブのライフスタイルとヴィンテージスポーツ美学を融合させた、Emily Oberg創設のウェルネスファッションブランド。",
+    "insight": "Emily ObergのパーソナルブランドとブランドAの融合",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/stussy-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/sportyrich-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -51,14 +51,14 @@ window.CORIN_DATA = {
       "description": "Literature Notes reader",
       "url": "https://fujimoto-cpu.github.io/literature/",
       "icon": "📚",
-      "pushed_at": "2026-11-29T23:40:28Z"
+      "pushed_at": "2026-12-03T19:47:56Z"
     },
     {
       "name": "recipes",
       "description": "",
       "url": "https://fujimoto-cpu.github.io/recipes/",
       "icon": "📄",
-      "pushed_at": "2026-11-27T21:55:47Z"
+      "pushed_at": "2026-12-02T19:39:06Z"
     },
     {
       "name": "tokyo-map",
@@ -944,6 +944,31 @@ window.CORIN_DATA = {
           ]
         },
         {
+          "name": "STUDIO SEVEN",
+          "hub": "STUDIO_SEVEN_リブランディング",
+          "status": "⏳ planning",
+          "desc": "",
+          "hub_info": {
+            "exists": true,
+            "path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/STUDIO_SEVEN_リブランディング.md",
+            "obsidian_uri": "obsidian://advanced-uri?vault=corin&filepath=00_%F0%9F%8F%A2%20company/projects/20261130_STUDIO_SEVEN_%E3%83%AA%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0/STUDIO_SEVEN_%E3%83%AA%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0.md",
+            "frontmatter": {
+              "type": "project",
+              "案件": "STUDIO_SEVEN_リブランディング",
+              "client": "STUDIO SEVEN",
+              "status": "planning",
+              "tags": "[project-board, ロゴ, リブランディング]",
+              "created": "2026-11-30",
+              "last_updated": "2026-11-30"
+            },
+            "links": [],
+            "process_progress": null
+          },
+          "meetings": [
+            "drop 'STUDIO' below and I'll send through the skil"
+          ]
+        },
+        {
           "name": "小山慶一郎（NEWS）／Starto",
           "hub": "小山_father-brand",
           "status": "🔄 active",
@@ -1247,6 +1272,150 @@ window.CORIN_DATA = {
   ],
   "recent_html": [
     {
+      "date": "2026-12-04",
+      "title": "古い版の見比べ",
+      "wiki": "index",
+      "category": "🎨 ブランド分析・トレンド（notes/） 45本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/版の見比べ/index.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/版の見比べ/index.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "四隅の弧｜Sの組文字 10案",
+      "wiki": "10案を比べる_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/完成見本に沿うS_再設計/四隅の弧_展開10案/10案を比べる_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/完成見本に沿うS_再設計/四隅の弧_展開10案/10案を比べる_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Sの組文字 10案 \\",
+      "wiki": "Sの組文字10案_拡大比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "",
+      "html_url": "",
+      "has_md": true
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Sの組文字 01–20｜STUDIO SEVEN",
+      "wiki": "Sの組文字01-20_拡大比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/筆記体S_追加11-20案/Sの組文字01-20_拡大比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/筆記体S_追加11-20案/Sの組文字01-20_拡大比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "STUDIO SEVEN \\",
+      "wiki": "STUDIO_SEVEN_原図と切替比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "",
+      "html_url": "",
+      "has_md": true
+    },
+    {
+      "date": "2026-12-03",
+      "title": "ALL 商品画像チェック｜GOD ONLY KNOWS",
+      "wiki": "写真付き_要修正一覧_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/写真付き_要修正一覧_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/写真付き_要修正一覧_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "商品TOPの物撮り比較｜GOD ONLY KNOWS",
+      "wiki": "カテゴリ別_TOP写真のガイド比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/物撮りガイド_一覧プレビュー_v1/カテゴリ別_TOP写真のガイド比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/物撮りガイド_一覧プレビュー_v1/カテゴリ別_TOP写真のガイド比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "商品画像の差し替え確認｜GOD ONLY KNOWS",
+      "wiki": "商品別_補正前・使用素材・補正後_v5",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/補正88件_v1/商品別_補正前・使用素材・補正後_v5.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/補正88件_v1/商品別_補正前・使用素材・補正後_v5.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜セールリール 20案｜黒のスタディ",
+      "wiki": "GOK_セールリール20案_v2",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/GOK_セールリール20案_v2.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/GOK_セールリール20案_v2.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "SALEの見え方｜GOD ONLY KNOWS",
+      "wiki": "SALEの見え方_2つの試写_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SALEの見え方_2つの試写/SALEの見え方_2つの試写_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SALEの見え方_2つの試写/SALEの見え方_2つの試写_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜新品の服を開く、4秒。",
+      "wiki": "GOK_SKIMS再考20案_画像付き_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SKIMS再考_身近な20案/GOK_SKIMS再考20案_画像付き_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SKIMS再考_身近な20案/GOK_SKIMS再考20案_画像付き_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜黒いギフトのセールリール20案",
+      "wiki": "GOK_ギフトリール20案_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/GOK_ギフトリール20案_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/GOK_ギフトリール20案_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜ギフトのセールリール 追加20案（21–40）",
+      "wiki": "GOK_追加20案_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/追加20案/GOK_追加20案_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/追加20案/GOK_追加20案_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜受け取る直前の20案",
+      "wiki": "GOK_受け取る直前の20案_画像と試写_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/受け取る直前_中身を見せない20案/GOK_受け取る直前の20案_画像と試写_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/受け取る直前_中身を見せない20案/GOK_受け取る直前の20案_画像と試写_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜手が映らないセールリール 40案",
+      "wiki": "GOK_手が入らない40案_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/手が入らない40案/GOK_手が入らない40案_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/手が入らない40案/GOK_手が入らない40案_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GOD ONLY KNOWS｜セールリール20案",
+      "wiki": "GOK_箱を使わない20案_画像付き_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/箱を使わない20案_最終比較/GOK_箱を使わない20案_画像付き_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/箱を使わない20案_最終比較/GOK_箱を使わない20案_画像付き_v1.html",
+      "has_md": false
+    },
+    {
       "date": "2026-11-30",
       "title": "Claudeに2つのGmailをつなぐ",
       "wiki": "2026-11-30_Claudeに2つのGmailをつなぐ方法_v1",
@@ -1259,171 +1428,27 @@ window.CORIN_DATA = {
       "date": "2026-11-30",
       "title": "古いHDDの片づけ",
       "wiki": "2026-11-30_古いHDDの片づけ_v2",
-      "category": "🎨 ブランド分析・トレンド（notes/） 40本",
+      "category": "🎨 ブランド分析・トレンド（notes/） 45本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/2026-11-30_古いHDDの片づけ_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/2026-11-30_古いHDDの片づけ_v2.html",
       "has_md": true
     },
     {
-      "date": "2026-11-26",
-      "title": "TRIBE契約書 図解つき",
-      "wiki": "2026-11-26_TRIBE契約書_図解つき本文_v1",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-26_TRIBE契約書_図解つき本文_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-26_TRIBE契約書_図解つき本文_v1.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-11-24",
-      "title": "TRIBE契約書まとめ",
-      "wiki": "2026-11-24_TRIBE契約書まとめ_v1",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-24_TRIBE契約書まとめ_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-24_TRIBE契約書まとめ_v1.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-11-23",
-      "title": "SNSと服の発信で選ぶ追加候補17人_横長_v2",
-      "wiki": "SNSと服の発信で選ぶ追加候補17人_横長_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/SNSと服の発信で選ぶ追加候補17人_横長_v2.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/SNSと服の発信で選ぶ追加候補17人_横長_v2.html",
+      "date": "2026-11-30",
+      "title": "ゴシック体のロゴ参考集｜STUDIO SEVEN",
+      "wiki": "STUDIO-SEVEN_ゴシック体ロゴ参考",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/STUDIO-SEVEN_ゴシック体ロゴ参考.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/STUDIO-SEVEN_ゴシック体ロゴ参考.html",
       "has_md": false
     },
     {
-      "date": "2026-11-23",
-      "title": "元200人再調査 アパレル運営者と確認保留 横長 v1",
-      "wiki": "元200人再調査_アパレル運営者と確認保留_横長_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/元200人再調査_アパレル運営者と確認保留_横長_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/元200人再調査_アパレル運営者と確認保留_横長_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-23",
-      "title": "元200人再調査 新規ブランド候補 横長 v1",
-      "wiki": "元200人再調査_新規ブランド候補_横長_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/元200人再調査_新規ブランド候補_横長_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/元200人再調査_新規ブランド候補_横長_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-23",
-      "title": "新規アパレルブランド候補100人",
-      "wiki": "写真で見るブランド候補100人_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/写真で見るブランド候補100人_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/写真で見るブランド候補100人_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-23",
-      "title": "写真で選ぶ新規ブランド候補200人",
-      "wiki": "写真で選ぶブランド候補200人_横長_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/写真で選ぶブランド候補200人_横長_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261123_新規アパレルブランド候補調査/_ai-drafts/写真で選ぶブランド候補200人_横長_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-20",
-      "title": "TRIBE 高井さんの実績",
-      "wiki": "tribe_send_v2_template",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_send_v2_template.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_send_v2_template.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-17",
-      "title": "CK BIRTHDAY BASH 2027｜年号リファレンス",
-      "wiki": "CK_2027_年号リファレンス_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261026_CrystalKay_birthday/_ai-drafts/20261117_ロゴ2027追加案/CK_2027_年号リファレンス_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261026_CrystalKay_birthday/_ai-drafts/20261117_ロゴ2027追加案/CK_2027_年号リファレンス_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-16",
-      "title": "TRIBE 高井さん 調査報告",
-      "wiki": "tribe_v2_template",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_v2_template.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-13_TRIBE高井さん_調査報告_img/tribe_v2_template.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-16",
-      "title": "Chat・Work・Codex の違い",
-      "wiki": "2026-11-16_ChatGPTのChat・Work・Codex比較_v1",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-16_ChatGPTのChat・Work・Codex比較_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-16_ChatGPTのChat・Work・Codex比較_v1.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-11-16",
-      "title": "LAVANDA ユーザー提供画像一覧",
-      "wiki": "ユーザー提供画像_クリック一覧_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/LAVANDA/_ai-drafts/20261104_27SPRING_グラフィック20案/31_ユーザー提供画像一覧_20261116/ユーザー提供画像_クリック一覧_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/LAVANDA/_ai-drafts/20261104_27SPRING_グラフィック20案/31_ユーザー提供画像一覧_20261116/ユーザー提供画像_クリック一覧_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-12",
-      "title": "営業ポータル — UI案 v17",
-      "wiki": "営業ポータル作り直し_UI案_v17",
-      "category": "🤖 AI推進資料（ai/） 110本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/ai/20260916_社員ポータル/_ai-drafts/営業ポータル作り直し_UI案_v17.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/ai/20260916_社員ポータル/_ai-drafts/営業ポータル作り直し_UI案_v17.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-11-11",
-      "title": "Claude全社使用量 4月〜10月",
-      "wiki": "2026-11-11_Claude全社使用量レポート_2026年4月から10月_v2",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-11_Claude全社使用量レポート_2026年4月から10月_v2.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-11_Claude全社使用量レポート_2026年4月から10月_v2.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Claude全社使用量 9月・10月",
-      "wiki": "2026-11-10_Claude全社使用量レポート_2026年9月10月_v2",
-      "category": "🤖 CORIN出力（outputs/） 259本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-10_Claude全社使用量レポート_2026年9月10月_v2.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-10_Claude全社使用量レポート_2026年9月10月_v2.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-11-08",
-      "title": "MEADOW. — 好きと、日々の記録",
-      "wiki": "index_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261108_MEADOW記録アプリ/app_v1/public/index_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261108_MEADOW記録アプリ/app_v1/public/index_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-07",
-      "title": "忘れそうな用事を知らせる。好きな記録を、あとで使えるようにする。",
-      "wiki": "meadow-capture-design_v6",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-capture-design_v6.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-capture-design_v6.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-11-07",
-      "title": "何ができる？ 毎日の用事と記録を助ける仕組み",
-      "wiki": "meadow-capture-preview_v6",
-      "category": "📁 案件ドラフト（_ai-drafts/） 88本",
-      "html_path": "/Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-capture-preview_v6.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/01_🏠 private/meadow/_ai-drafts/20261107_Tuckii風アプリ設計/meadow-capture-preview_v6.html",
+      "date": "2026-11-30",
+      "title": "STUDIO SEVEN REBRANDING｜ロゴデザイン企画書",
+      "wiki": "studio-seven-rebranding_v2",
+      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/studio-seven-rebranding_v2.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/studio-seven-rebranding_v2.html",
       "has_md": false
     }
   ],
