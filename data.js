@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "weather": {
-    "desc": "Partly Cloudy ",
+    "desc": "Light drizzle",
     "temp": "19",
     "icon": "☁️"
   },
   "letter": {
-    "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
-    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はPartly Cloudy 、19度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>CULL NI</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /)/)\n( ≧ ▽≦)\n⊃  🎶",
+    "html": "<p class='letter-greeting'>ゆりこ、おはよ！</p><p class='letter-text'>今日はLight drizzle、19度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Mad happy</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "CULL NI",
-    "tagline": "「素敵な1日を」をコンセプトに、ドレス×カジュアルという独自領域を切り拓いた日本のメンズブランド。気の利いたディテールと品の良い仕立てで、20-30代の感度高い層を魅了する。",
-    "insight": "ハイブリッド領域の独占",
+    "name": "Mad happy",
+    "tagline": "\"Optimism is a practice.\" ——メンタルヘルスを哲学の核に据えた、ロサンゼルス発ライフスタイルブランド。",
+    "insight": "コミュニティ型マーケティングの設計",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/cullni-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/madhappy-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -1275,9 +1275,18 @@ window.CORIN_DATA = {
       "date": "2026-12-05",
       "title": "Muse・Duet・dots比較",
       "wiki": "2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1",
-      "category": "🤖 CORIN出力（outputs/） 260本",
+      "category": "🤖 CORIN出力（outputs/） 261本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1.html",
+      "has_md": true
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Muse・dotsアプリ事例",
+      "wiki": "2026-12-05_Muse_dots_アプリ事例ギャラリー_v1",
+      "category": "🤖 CORIN出力（outputs/） 261本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_dots_アプリ事例ギャラリー_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_dots_アプリ事例ギャラリー_v1.html",
       "has_md": true
     },
     {
@@ -1428,7 +1437,7 @@ window.CORIN_DATA = {
       "date": "2026-11-30",
       "title": "Claudeに2つのGmailをつなぐ",
       "wiki": "2026-11-30_Claudeに2つのGmailをつなぐ方法_v1",
-      "category": "🤖 CORIN出力（outputs/） 260本",
+      "category": "🤖 CORIN出力（outputs/） 261本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
       "has_md": true
@@ -1441,15 +1450,6 @@ window.CORIN_DATA = {
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/2026-11-30_古いHDDの片づけ_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/notes/2026-10-18_データ棚卸し/2026-11-30_古いHDDの片づけ_v2.html",
       "has_md": true
-    },
-    {
-      "date": "2026-11-30",
-      "title": "ゴシック体のロゴ参考集｜STUDIO SEVEN",
-      "wiki": "STUDIO-SEVEN_ゴシック体ロゴ参考",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/STUDIO-SEVEN_ゴシック体ロゴ参考.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/STUDIO-SEVEN_ゴシック体ロゴ参考.html",
-      "has_md": false
     }
   ],
   "static_links": {
