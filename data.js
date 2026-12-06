@@ -6,8 +6,8 @@ window.CORIN_DATA = {
     "icon": "🌧"
   },
   "letter": {
-    "ascii": " /)/)\n( ≧ ▽≦)\n⊃  🎶",
-    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はPatchy rain nearby、22度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Human race</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /)/) ˚｡´☆\n( . .) ☆´˚｡\n⊃  ❤️ ☆",
+    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はPatchy rain nearby、22度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>LOEWE</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Human race",
-    "tagline": "ウェルネスを起点に、スキンケア・アパレル・カルチャーを横断するファレル・ウィリアムス創設のライフスタイルブランド。",
-    "insight": "ナレッジ管理：このノートがPhase 0 の素材になる",
+    "name": "LOEWE",
+    "tagline": "「職人技はLoeweの心臓」——1846年創設、スペイン最古のラグジュアリーハウスがJonathan Andersonのもとでアートとユーモアを武器にラグジュアリーの再定義を続けている。",
+    "insight": "職人技を現代的に語る方法",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/humanrace-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/loewe-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -1275,7 +1275,7 @@ window.CORIN_DATA = {
       "date": "2026-12-06",
       "title": "タスクノート｜AIタスク管理アプリ 画面モック",
       "wiki": "2026-12-06_AIタスク管理アプリ_画面モック_v1",
-      "category": "🤖 CORIN出力（outputs/） 262本",
+      "category": "🤖 CORIN出力（outputs/） 263本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-06_AIタスク管理アプリ_画面モック_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-06_AIタスク管理アプリ_画面モック_v1.html",
       "has_md": true
@@ -1284,7 +1284,7 @@ window.CORIN_DATA = {
       "date": "2026-12-05",
       "title": "Muse・Duet・dots比較",
       "wiki": "2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1",
-      "category": "🤖 CORIN出力（outputs/） 262本",
+      "category": "🤖 CORIN出力（outputs/） 263本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1.html",
       "has_md": true
@@ -1293,7 +1293,7 @@ window.CORIN_DATA = {
       "date": "2026-12-05",
       "title": "Muse・dotsアプリ事例",
       "wiki": "2026-12-05_Muse_dots_アプリ事例ギャラリー_v1",
-      "category": "🤖 CORIN出力（outputs/） 262本",
+      "category": "🤖 CORIN出力（outputs/） 263本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_dots_アプリ事例ギャラリー_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_dots_アプリ事例ギャラリー_v1.html",
       "has_md": true
@@ -1446,7 +1446,7 @@ window.CORIN_DATA = {
       "date": "2026-11-30",
       "title": "Claudeに2つのGmailをつなぐ",
       "wiki": "2026-11-30_Claudeに2つのGmailをつなぐ方法_v1",
-      "category": "🤖 CORIN出力（outputs/） 262本",
+      "category": "🤖 CORIN出力（outputs/） 263本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
       "has_md": true
