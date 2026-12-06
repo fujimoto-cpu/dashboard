@@ -6,8 +6,8 @@ window.CORIN_DATA = {
     "icon": "🌧"
   },
   "letter": {
-    "ascii": " /)/) ˚｡´☆\n( . .) ☆´˚｡\n⊃  ❤️ ☆",
-    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はPatchy rain nearby、22度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>LOEWE</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /) /)\n(  • •)\n⊃ 🍵",
+    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はPatchy rain nearby、22度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Ae sop</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "LOEWE",
-    "tagline": "「職人技はLoeweの心臓」——1846年創設、スペイン最古のラグジュアリーハウスがJonathan Andersonのもとでアートとユーモアを武器にラグジュアリーの再定義を続けている。",
-    "insight": "職人技を現代的に語る方法",
+    "name": "Ae sop",
+    "tagline": "「製品は完全に機能的。パッケージと店舗空間でのみ感情的体験を作る。」——1987年メルボルン発、哲学と建築が融合したスキンケアの最高峰。",
+    "insight": "文学的テキストで製品を格上げ",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/loewe-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/aesop-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -1275,16 +1275,25 @@ window.CORIN_DATA = {
       "date": "2026-12-06",
       "title": "タスクノート｜AIタスク管理アプリ 画面モック",
       "wiki": "2026-12-06_AIタスク管理アプリ_画面モック_v1",
-      "category": "🤖 CORIN出力（outputs/） 263本",
+      "category": "🤖 CORIN出力（outputs/） 264本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-06_AIタスク管理アプリ_画面モック_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-06_AIタスク管理アプリ_画面モック_v1.html",
       "has_md": true
     },
     {
+      "date": "2026-12-06",
+      "title": "大文字Sの筆記体 50｜書体リファレンス",
+      "wiki": "Sの書体見本50_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261206_大文字Sの書体リファレンス50/Sの書体見本50_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261206_大文字Sの書体リファレンス50/Sの書体見本50_v1.html",
+      "has_md": false
+    },
+    {
       "date": "2026-12-05",
       "title": "Muse・Duet・dots比較",
       "wiki": "2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1",
-      "category": "🤖 CORIN出力（outputs/） 263本",
+      "category": "🤖 CORIN出力（outputs/） 264本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_Duet_dots_タスク管理活用事例比較_v1.html",
       "has_md": true
@@ -1293,7 +1302,7 @@ window.CORIN_DATA = {
       "date": "2026-12-05",
       "title": "Muse・dotsアプリ事例",
       "wiki": "2026-12-05_Muse_dots_アプリ事例ギャラリー_v1",
-      "category": "🤖 CORIN出力（outputs/） 263本",
+      "category": "🤖 CORIN出力（outputs/） 264本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_dots_アプリ事例ギャラリー_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-05_Muse_dots_アプリ事例ギャラリー_v1.html",
       "has_md": true
@@ -1311,7 +1320,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "四隅の弧｜Sの組文字 10案",
       "wiki": "10案を比べる_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/完成見本に沿うS_再設計/四隅の弧_展開10案/10案を比べる_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/完成見本に沿うS_再設計/四隅の弧_展開10案/10案を比べる_v1.html",
       "has_md": false
@@ -1320,7 +1329,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "Sの組文字 10案 \\",
       "wiki": "Sの組文字10案_拡大比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "",
       "html_url": "",
       "has_md": true
@@ -1329,7 +1338,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "Sの組文字 01–20｜STUDIO SEVEN",
       "wiki": "Sの組文字01-20_拡大比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/筆記体S_追加11-20案/Sの組文字01-20_拡大比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261203_SVN_曲線モノグラム/筆記体S_追加11-20案/Sの組文字01-20_拡大比較_v1.html",
       "has_md": false
@@ -1338,7 +1347,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "STUDIO SEVEN \\",
       "wiki": "STUDIO_SEVEN_原図と切替比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "",
       "html_url": "",
       "has_md": true
@@ -1347,7 +1356,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "ALL 商品画像チェック｜GOD ONLY KNOWS",
       "wiki": "写真付き_要修正一覧_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/写真付き_要修正一覧_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/写真付き_要修正一覧_v1.html",
       "has_md": false
@@ -1356,7 +1365,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "商品TOPの物撮り比較｜GOD ONLY KNOWS",
       "wiki": "カテゴリ別_TOP写真のガイド比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/物撮りガイド_一覧プレビュー_v1/カテゴリ別_TOP写真のガイド比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/物撮りガイド_一覧プレビュー_v1/カテゴリ別_TOP写真のガイド比較_v1.html",
       "has_md": false
@@ -1365,7 +1374,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "商品画像の差し替え確認｜GOD ONLY KNOWS",
       "wiki": "商品別_補正前・使用素材・補正後_v5",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/補正88件_v1/商品別_補正前・使用素材・補正後_v5.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_ALL商品画像監査/補正88件_v1/商品別_補正前・使用素材・補正後_v5.html",
       "has_md": false
@@ -1374,7 +1383,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜セールリール 20案｜黒のスタディ",
       "wiki": "GOK_セールリール20案_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/GOK_セールリール20案_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/GOK_セールリール20案_v2.html",
       "has_md": false
@@ -1383,7 +1392,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "SALEの見え方｜GOD ONLY KNOWS",
       "wiki": "SALEの見え方_2つの試写_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SALEの見え方_2つの試写/SALEの見え方_2つの試写_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SALEの見え方_2つの試写/SALEの見え方_2つの試写_v1.html",
       "has_md": false
@@ -1392,7 +1401,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜新品の服を開く、4秒。",
       "wiki": "GOK_SKIMS再考20案_画像付き_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SKIMS再考_身近な20案/GOK_SKIMS再考20案_画像付き_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/SKIMS再考_身近な20案/GOK_SKIMS再考20案_画像付き_v1.html",
       "has_md": false
@@ -1401,7 +1410,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜黒いギフトのセールリール20案",
       "wiki": "GOK_ギフトリール20案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/GOK_ギフトリール20案_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/GOK_ギフトリール20案_v1.html",
       "has_md": false
@@ -1410,7 +1419,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜ギフトのセールリール 追加20案（21–40）",
       "wiki": "GOK_追加20案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/追加20案/GOK_追加20案_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/ギフト編/追加20案/GOK_追加20案_v1.html",
       "has_md": false
@@ -1419,7 +1428,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜受け取る直前の20案",
       "wiki": "GOK_受け取る直前の20案_画像と試写_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/受け取る直前_中身を見せない20案/GOK_受け取る直前の20案_画像と試写_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/受け取る直前_中身を見せない20案/GOK_受け取る直前の20案_画像と試写_v1.html",
       "has_md": false
@@ -1428,7 +1437,7 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜手が映らないセールリール 40案",
       "wiki": "GOK_手が入らない40案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/手が入らない40案/GOK_手が入らない40案_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/手が入らない40案/GOK_手が入らない40案_v1.html",
       "has_md": false
@@ -1437,19 +1446,10 @@ window.CORIN_DATA = {
       "date": "2026-12-03",
       "title": "GOD ONLY KNOWS｜セールリール20案",
       "wiki": "GOK_箱を使わない20案_画像付き_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 111本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 112本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/箱を使わない20案_最終比較/GOK_箱を使わない20案_画像付き_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/_ai-drafts/20261203_セールリール/箱を使わない20案_最終比較/GOK_箱を使わない20案_画像付き_v1.html",
       "has_md": false
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Claudeに2つのGmailをつなぐ",
-      "wiki": "2026-11-30_Claudeに2つのGmailをつなぐ方法_v1",
-      "category": "🤖 CORIN出力（outputs/） 263本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-11-30_Claudeに2つのGmailをつなぐ方法_v1.html",
-      "has_md": true
     }
   ],
   "static_links": {
