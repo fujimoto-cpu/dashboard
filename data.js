@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-12-12",
+  "date": "2026-12-19",
   "weather": {
-    "desc": "Patchy rain nearby",
-    "temp": "17",
-    "icon": "🌧"
+    "desc": "Overcast ",
+    "temp": "16",
+    "icon": "☁️"
   },
   "letter": {
-    "ascii": " /) /)\n(  • •)\n⊃ 🍵",
-    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はPatchy rain nearby、17度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Maison Kitsuné</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /)/)\n( ≧ ▽≦)\n⊃  🎶",
+    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はOvercast 、16度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>APOTHEKE FRAGRANCE</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Maison Kitsuné",
-    "tagline": "ファッション・音楽・カフェを一体化したパリ×東京発のライフスタイルブランド。2002年設立、年商9,400万ユーロ。",
-    "insight": "シンボル（キツネ）の多面的な使い方",
+    "name": "APOTHEKE FRAGRANCE",
+    "tagline": "千葉のアトリエで全てを手作りする日本のクラフトフレグランスブランド。古来の日本の感性と現代デザインを橋渡しし、お香で「家に置いてオシャレ」を再定義した。",
+    "insight": "INSIGHT 01",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/maison-kitsune-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/apotheke-fragrance-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -51,7 +51,7 @@ window.CORIN_DATA = {
       "description": "Literature Notes reader",
       "url": "https://fujimoto-cpu.github.io/literature/",
       "icon": "📚",
-      "pushed_at": "2026-12-08T19:42:08Z"
+      "pushed_at": "2026-12-18T19:44:59Z"
     },
     {
       "name": "recipes",
@@ -965,7 +965,8 @@ window.CORIN_DATA = {
             "process_progress": null
           },
           "meetings": [
-            "drop 'STUDIO' below and I'll send through the skil"
+            "drop 'STUDIO' below and I'll send through the skil",
+            "🪄 GenAI_comment STUDIO and i'll send you the link"
           ]
         },
         {
@@ -1219,74 +1220,45 @@ window.CORIN_DATA = {
             "@2026年5月13日_Armillary._川田はるくんとの打ち合わせ_議事メモ",
             "👗️ Armillary."
           ]
-        },
-        {
-          "name": "Armillary.",
-          "hub": "AM_26SS",
-          "status": "📦 archived",
-          "desc": "filters:",
-          "hub_info": {
-            "exists": true,
-            "path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/AM/20251125_AM_26SS/AM_26SS.md",
-            "obsidian_uri": "obsidian://advanced-uri?vault=corin&filepath=00_%F0%9F%8F%A2%20company/projects/AM/20251125_AM_26SS/AM_26SS.md",
-            "frontmatter": {
-              "type": "project",
-              "案件": "AM_26SS",
-              "client": "Armillary.",
-              "status": "archived",
-              "priority": "P3",
-              "start": "2025-11-25",
-              "deadline": "2026-04-30",
-              "end_date": "2026-05-01",
-              "tags": "[project-board, archived, Armillary, 26SS, アパレル]",
-              "created": "2025-11-25",
-              "last_updated": "2026-05-31"
-            },
-            "links": [],
-            "process_progress": {
-              "K": "⬜",
-              "0": "⬜",
-              "0-1": "⬜",
-              "A": "⬜",
-              "B": "⬜",
-              "C": "⬜",
-              "Z": "⬜",
-              "V": "⬜",
-              "Y": "⬜",
-              "R-mid": "⬜",
-              "R-final": "⬜",
-              "completed_count": 0,
-              "in_progress_count": 0,
-              "total_count": 11
-            }
-          },
-          "meetings": [
-            "2026-06-02_Armillary._本人打ち合わせ_議事メモ",
-            "2026-08-25_Armillary._THINK_ニットサンプル確認・修正打ち合わせ_議事メモ",
-            "@2026年5月13日_Armillary._川田はるくんとの打ち合わせ_議事メモ",
-            "👗️ Armillary."
-          ]
         }
       ]
     }
   ],
   "recent_html": [
     {
-      "date": "2026-12-11",
-      "title": "片寄涼太 ブランド提案 SOFT ARCHIVE v10",
-      "wiki": "片寄涼太_ブランド提案_SOFT-ARCHIVE_v10",
+      "date": "2026-12-18",
+      "title": "Armillary. お守りジュエリー販売セット10案",
+      "wiki": "Armillary_お守りジュエリー販売セット10案_v1",
       "category": "📁 案件ドラフト（_ai-drafts/） 221本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_ブランド提案_SOFT-ARCHIVE_v10.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_ブランド提案_SOFT-ARCHIVE_v10.html",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/AM/_ai-drafts/20261218_お守りジュエリー販売セット/Armillary_お守りジュエリー販売セット10案_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/AM/_ai-drafts/20261218_お守りジュエリー販売セット/Armillary_お守りジュエリー販売セット10案_v1.html",
       "has_md": false
     },
     {
-      "date": "2026-12-11",
-      "title": "片寄涼太｜SOFT ARCHIVE 提案 v9",
-      "wiki": "片寄涼太_ブランド提案_SOFT-ARCHIVE_v9",
+      "date": "2026-12-16",
+      "title": "片寄涼太_アパレルブランド提案_v46",
+      "wiki": "片寄涼太_アパレルブランド提案_v46",
       "category": "📁 案件ドラフト（_ai-drafts/） 221本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_ブランド提案_SOFT-ARCHIVE_v9.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_ブランド提案_SOFT-ARCHIVE_v9.html",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v46.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v46.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-15",
+      "title": "片寄涼太 提案資料 v28とv33の比較 v1",
+      "wiki": "片寄涼太_提案資料_v28とv33の比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 221本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_提案資料_v28とv33の比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_提案資料_v28とv33の比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "片寄涼太 アパレルブランド提案 v30",
+      "wiki": "input_v30",
+      "category": "📁 案件ドラフト（_ai-drafts/） 221本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261214_v31_Codex発注/input_v30.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261214_v31_Codex発注/input_v30.html",
       "has_md": false
     },
     {
@@ -1431,24 +1403,6 @@ window.CORIN_DATA = {
       "category": "📁 案件ドラフト（_ai-drafts/） 221本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/白濱亜嵐と片寄涼太_ブランド企画リサーチ_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/白濱亜嵐と片寄涼太_ブランド企画リサーチ_v2.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-09",
-      "title": "LAVANDA シャーリングプリント 100案",
-      "wiki": "LAVANDA_シャーリングプリント100案_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 221本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/LAVANDA/2026SUMMER/_ai-drafts/20261208_菊田さんから/LAVANDA_シャーリングプリント100案_v2.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/LAVANDA/2026SUMMER/_ai-drafts/20261208_菊田さんから/LAVANDA_シャーリングプリント100案_v2.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-08",
-      "title": "STUDIO SEVEN｜リブランディング 08の展開20案＋新規20案",
-      "wiki": "STUDIO_SEVEN_08発展20案と新規20案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 221本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261208_08の光20案と新規20案/STUDIO_SEVEN_08発展20案と新規20案_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261130_STUDIO_SEVEN_リブランディング/_ai-drafts/20261208_08の光20案と新規20案/STUDIO_SEVEN_08発展20案と新規20案_v1.html",
       "has_md": false
     }
   ],
