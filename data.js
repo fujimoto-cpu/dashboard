@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "weather": {
     "desc": "Partly Cloudy ",
-    "temp": "11",
+    "temp": "14",
     "icon": "☁️"
   },
   "letter": {
-    "ascii": " /) /)\n(  • •)\n⊃ 🍵",
-    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はPartly Cloudy 、11度。<br>今日も70%ルールでいこう。完璧じゃなくていいよ。<br>今日の倉庫から：<strong>Ae sop</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": " /)/) ˚｡´☆\n( . .) ☆´˚｡\n⊃  ❤️ ☆",
+    "html": "<p class='letter-greeting'>おはよ、ゆりこ。</p><p class='letter-text'>今日はPartly Cloudy 、14度。<br>今日も70%ルールでいこう。完璧じゃなくていいよ。<br>今日の倉庫から：<strong>AMBUSH</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Ae sop",
-    "tagline": "「製品は完全に機能的。パッケージと店舗空間でのみ感情的体験を作る。」——1987年メルボルン発、哲学と建築が融合したスキンケアの最高峰。",
-    "insight": "文学的テキストで製品を格上げ",
+    "name": "AMBUSH",
+    "tagline": "東京を拠点に、Yoon Ahn と VERBAL が 2008 年に設立。大胆なオーバーサイズジュエリーから全身アパレルへと拡張し、Dior MenとNikeのコンサルタントとして高級ファッション界にまで橋渡しした、音楽×ジュエリー×ストリートの交差点。",
+    "insight": "Insight 01",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/aesop-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/ambush-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -51,7 +51,7 @@ window.CORIN_DATA = {
       "description": "Literature Notes reader",
       "url": "https://fujimoto-cpu.github.io/literature/",
       "icon": "📚",
-      "pushed_at": "2026-12-21T19:51:09Z"
+      "pushed_at": "2026-12-22T19:43:56Z"
     },
     {
       "name": "recipes",
@@ -1226,6 +1226,24 @@ window.CORIN_DATA = {
   ],
   "recent_html": [
     {
+      "date": "2026-12-22",
+      "title": "TRIBEにAI開発を依頼するか 判断資料",
+      "wiki": "2026-12-22_TRIBE依頼判断資料_v1",
+      "category": "🤖 CORIN出力（outputs/） 264本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-22_TRIBE依頼判断資料_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-22_TRIBE依頼判断資料_v1.html",
+      "has_md": true
+    },
+    {
+      "date": "2026-12-22",
+      "title": "片寄涼太_アパレルブランド提案_v91",
+      "wiki": "片寄涼太_アパレルブランド提案_v91",
+      "category": "📁 案件ドラフト（_ai-drafts/） 225本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v91.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v91.html",
+      "has_md": false
+    },
+    {
       "date": "2026-12-21",
       "title": "片寄涼太さん レザーバッグとチャーム 20案",
       "wiki": "レザーバッグとチャーム20案_比較_v1",
@@ -1259,15 +1277,6 @@ window.CORIN_DATA = {
       "category": "📁 案件ドラフト（_ai-drafts/） 225本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_革バッグ_SNS撮影リファレンス/革バッグ_SNS撮影リファレンス20点_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_革バッグ_SNS撮影リファレンス/革バッグ_SNS撮影リファレンス20点_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-21",
-      "title": "片寄涼太_アパレルブランド提案_v85",
-      "wiki": "片寄涼太_アパレルブランド提案_v85",
-      "category": "📁 案件ドラフト（_ai-drafts/） 225本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v85.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v85.html",
       "has_md": false
     },
     {
@@ -1391,15 +1400,6 @@ window.CORIN_DATA = {
       "date": "2026-12-09",
       "title": "白濱亜嵐 \\",
       "wiki": "shirahama",
-      "category": "📁 案件ドラフト（_ai-drafts/） 225本",
-      "html_path": "",
-      "html_url": "",
-      "has_md": true
-    },
-    {
-      "date": "2026-12-09",
-      "title": "人物追加用ひな形 \\",
-      "wiki": "template",
       "category": "📁 案件ドラフト（_ai-drafts/） 225本",
       "html_path": "",
       "html_url": "",
