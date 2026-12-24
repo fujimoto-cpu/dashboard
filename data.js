@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "weather": {
-    "desc": "Patchy rain nearby",
-    "temp": "15",
-    "icon": "🌧"
+    "desc": "Overcast ",
+    "temp": "16",
+    "icon": "☁️"
   },
   "letter": {
-    "ascii": " /) /)\n(  • •)\n⊃ 🍵",
-    "html": "<p class='letter-greeting'>ゆりこ、おはよ！</p><p class='letter-text'>今日はPatchy rain nearby、15度。<br>今日も70%ルールでいこう。完璧じゃなくていいよ。<br>今日の倉庫から：<strong>Casablanca</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
+    "html": "<p class='letter-greeting'>ゆりこ、おはよ！</p><p class='letter-text'>今日はOvercast 、16度。<br>金曜日。土日に持ち越さないこと、整理しよ。<br>今日の倉庫から：<strong>Casablanca</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -24,7 +24,7 @@ window.CORIN_DATA = {
   "brand": {
     "name": "Casablanca",
     "tagline": "パリとモロッコの間に浮かぶ、享楽的ラグジュアリー。Charaf Tajerが2018年に創設したCasablancaは、Art Deco・テニスコート・シルクプリントという独自の美学で、ラグジュアリーメンズウェアの新しい地平を切り拓いた。",
-    "insight": "一つのモチーフを「世界観のOS」にする",
+    "insight": "「革命」ではなく「再バランス」で既存市場に入る",
     "image_url": null,
     "local_path": "00_🏢 company/secretary/notes/casablanca-brand-analysis.html"
   },
@@ -1226,10 +1226,37 @@ window.CORIN_DATA = {
   ],
   "recent_html": [
     {
+      "date": "2026-12-25",
+      "title": "MDグッズ案ストック",
+      "wiki": "MDグッズ案ストック_v5",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/MD/_ai-drafts/MDグッズ案ストック_v5.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/MD/_ai-drafts/MDグッズ案ストック_v5.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Hey! Say! JUMP 20周年 グッズ提案",
+      "wiki": "JUMP20_グッズ提案_比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/JUMP20_グッズ提案_比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/JUMP20_グッズ提案_比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-24",
+      "title": "comparison-source",
+      "wiki": "comparison-source",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/comparison-source.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/comparison-source.html",
+      "has_md": false
+    },
+    {
       "date": "2026-12-23",
       "title": "片寄涼太｜参考ブランド別着用",
       "wiki": "参考ブランド別着用_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_参考ブランド別着用_v1/参考ブランド別着用_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_参考ブランド別着用_v1/参考ブランド別着用_v1.html",
       "has_md": false
@@ -1238,7 +1265,7 @@ window.CORIN_DATA = {
       "date": "2026-12-23",
       "title": "片寄涼太｜春夏の着用とディテール",
       "wiki": "春夏リファレンス_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/春夏リファレンス_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/春夏リファレンス_v1.html",
       "has_md": false
@@ -1247,7 +1274,7 @@ window.CORIN_DATA = {
       "date": "2026-12-23",
       "title": "片寄涼太｜春夏着用案",
       "wiki": "片寄涼太_春夏着用案_v74",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/片寄涼太_春夏着用案_v74.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/片寄涼太_春夏着用案_v74.html",
       "has_md": false
@@ -1256,7 +1283,7 @@ window.CORIN_DATA = {
       "date": "2026-12-23",
       "title": "片寄涼太｜男性着用参考",
       "wiki": "男性着用参考_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_男性着用資料_v1/男性着用参考_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_男性着用資料_v1/男性着用参考_v1.html",
       "has_md": false
@@ -1265,7 +1292,7 @@ window.CORIN_DATA = {
       "date": "2026-12-23",
       "title": "片寄涼太 アパレルブランド提案｜エディトリアル案 v7",
       "wiki": "片寄涼太_アパレルブランド提案_エディトリアル案_v8",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_エディトリアル案_v8.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_エディトリアル案_v8.html",
       "has_md": false
@@ -1283,7 +1310,7 @@ window.CORIN_DATA = {
       "date": "2026-12-22",
       "title": "片寄涼太_アパレルブランド提案_v91",
       "wiki": "片寄涼太_アパレルブランド提案_v91",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v91.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v91.html",
       "has_md": false
@@ -1292,7 +1319,7 @@ window.CORIN_DATA = {
       "date": "2026-12-21",
       "title": "片寄涼太さん レザーバッグとチャーム 20案",
       "wiki": "レザーバッグとチャーム20案_比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム20案/レザーバッグとチャーム20案_比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム20案/レザーバッグとチャーム20案_比較_v1.html",
       "has_md": false
@@ -1301,7 +1328,7 @@ window.CORIN_DATA = {
       "date": "2026-12-21",
       "title": "革バッグ×チャーム 実物写真20点",
       "wiki": "革バッグとチャーム_実物写真20点_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真20点_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真20点_v1.html",
       "has_md": false
@@ -1310,7 +1337,7 @@ window.CORIN_DATA = {
       "date": "2026-12-21",
       "title": "革バッグ×チャーム 実物写真40点",
       "wiki": "革バッグとチャーム_実物写真40点_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真40点_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真40点_v2.html",
       "has_md": false
@@ -1319,7 +1346,7 @@ window.CORIN_DATA = {
       "date": "2026-12-21",
       "title": "革バッグのSNS撮影リファレンス 20点",
       "wiki": "革バッグ_SNS撮影リファレンス20点_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_革バッグ_SNS撮影リファレンス/革バッグ_SNS撮影リファレンス20点_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_革バッグ_SNS撮影リファレンス/革バッグ_SNS撮影リファレンス20点_v1.html",
       "has_md": false
@@ -1328,7 +1355,7 @@ window.CORIN_DATA = {
       "date": "2026-12-18",
       "title": "Armillary. お守りジュエリー販売セット10案",
       "wiki": "Armillary_お守りジュエリー販売セット10案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/AM/_ai-drafts/20261218_お守りジュエリー販売セット/Armillary_お守りジュエリー販売セット10案_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/AM/_ai-drafts/20261218_お守りジュエリー販売セット/Armillary_お守りジュエリー販売セット10案_v1.html",
       "has_md": false
@@ -1337,7 +1364,7 @@ window.CORIN_DATA = {
       "date": "2026-12-15",
       "title": "片寄涼太 提案資料 v28とv33の比較 v1",
       "wiki": "片寄涼太_提案資料_v28とv33の比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_提案資料_v28とv33の比較_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_提案資料_v28とv33の比較_v1.html",
       "has_md": false
@@ -1346,7 +1373,7 @@ window.CORIN_DATA = {
       "date": "2026-12-14",
       "title": "片寄涼太 アパレルブランド提案 v30",
       "wiki": "input_v30",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261214_v31_Codex発注/input_v30.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261214_v31_Codex発注/input_v30.html",
       "has_md": false
@@ -1355,7 +1382,7 @@ window.CORIN_DATA = {
       "date": "2026-12-11",
       "title": "GOD ONLY KNOWS · 27 SPRING",
       "wiki": "GOK_カラフルグラフィック100案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261211_カラフルTシャツ100案/GOK_カラフルグラフィック100案_v1.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261211_カラフルTシャツ100案/GOK_カラフルグラフィック100案_v1.html",
       "has_md": false
@@ -1364,7 +1391,7 @@ window.CORIN_DATA = {
       "date": "2026-12-10",
       "title": "片寄涼太｜LDHブランド提案 BETWEEN HOURS",
       "wiki": "片寄涼太_LDHブランド提案_BETWEEN-HOURS_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v2.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v2.html",
       "has_md": false
@@ -1373,36 +1400,9 @@ window.CORIN_DATA = {
       "date": "2026-12-10",
       "title": "片寄涼太｜BETWEEN HOURS v3",
       "wiki": "片寄涼太_LDHブランド提案_BETWEEN-HOURS_v3",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v3.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v3.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-10",
-      "title": "片寄涼太｜アーティストの好み・起用歴・着用ブランド",
-      "wiki": "片寄涼太_アーティスト・起用歴・Instagram着用調査_20261210",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アーティスト・起用歴・Instagram着用調査_20261210.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アーティスト・起用歴・Instagram着用調査_20261210.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-09",
-      "title": "LDHブランド企画｜2人の比較",
-      "wiki": "LDH_2人のファッション提案_社内比較",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/LDH_2人のファッション提案_社内比較.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/LDH_2人のファッション提案_社内比較.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-09",
-      "title": "LDH ファン層・商品魅力の検証",
-      "wiki": "LDH_ファン層と商品魅力の検証_追補_20261209",
-      "category": "📁 案件ドラフト（_ai-drafts/） 231本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/LDH_ファン層と商品魅力の検証_追補_20261209.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/LDH_ファン層と商品魅力の検証_追補_20261209.html",
       "has_md": false
     }
   ],
