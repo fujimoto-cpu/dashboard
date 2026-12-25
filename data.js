@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "weather": {
-    "desc": "Overcast ",
-    "temp": "16",
-    "icon": "☁️"
+    "desc": "Sunny",
+    "temp": "12",
+    "icon": "☀️"
   },
   "letter": {
     "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
-    "html": "<p class='letter-greeting'>ゆりこ、おはよ！</p><p class='letter-text'>今日はOvercast 、16度。<br>金曜日。土日に持ち越さないこと、整理しよ。<br>今日の倉庫から：<strong>Casablanca</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はSunny、12度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Jacq emus</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,11 +22,11 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Casablanca",
-    "tagline": "パリとモロッコの間に浮かぶ、享楽的ラグジュアリー。Charaf Tajerが2018年に創設したCasablancaは、Art Deco・テニスコート・シルクプリントという独自の美学で、ラグジュアリーメンズウェアの新しい地平を切り拓いた。",
-    "insight": "「革命」ではなく「再バランス」で既存市場に入る",
+    "name": "Jacq emus",
+    "tagline": "南フランスのプロヴァンスに根ざした感情的ミニマリズム。19-20歳で独学創業、世界的ラグジュアリーブランドへ成長したSimon Porte Jacquemusの軌跡。",
+    "insight": "感情（ノスタルジア・喜び・光）をビジュアル言語に変換する",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/casablanca-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/jacquemus-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
@@ -738,6 +738,31 @@ window.CORIN_DATA = {
           ]
         },
         {
+          "name": "マッサマン",
+          "hub": "マッサマン",
+          "status": "⏳ planning",
+          "desc": "filters:",
+          "hub_info": {
+            "exists": true,
+            "path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261225_マッサマン/マッサマン.md",
+            "obsidian_uri": "obsidian://advanced-uri?vault=corin&filepath=00_%F0%9F%8F%A2%20company/projects/20261225_%E3%83%9E%E3%83%83%E3%82%B5%E3%83%9E%E3%83%B3/%E3%83%9E%E3%83%83%E3%82%B5%E3%83%9E%E3%83%B3.md",
+            "frontmatter": {
+              "type": "project",
+              "案件": "マッサマン",
+              "status": "planning",
+              "priority": "P2",
+              "start": "2026-12-25",
+              "stakeholders": "[]",
+              "tags": "[project-board, マッサマン, グッズ, 提案]",
+              "created": "2026-12-25",
+              "last_updated": "2026-12-25"
+            },
+            "links": [],
+            "process_progress": null
+          },
+          "meetings": []
+        },
+        {
           "name": "GOK",
           "hub": "GOK_20260426_カット編集",
           "status": "🔄 active",
@@ -1227,182 +1252,182 @@ window.CORIN_DATA = {
   "recent_html": [
     {
       "date": "2026-12-25",
+      "title": "GOK 白T 墨黒のかすれと刷りムラ",
+      "wiki": "GOK_墨黒文字_透過プレビュー_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_墨黒文字_透過プレビュー_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_墨黒文字_透過プレビュー_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 80年代スポーツ配色",
+      "wiki": "GOK_白T_80年代スポーツ配色比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_80年代スポーツ配色比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_80年代スポーツ配色比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T にじむ色帯",
+      "wiki": "GOK_白T_にじむ色帯比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_にじむ色帯比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_にじむ色帯比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T カラーラベル比較",
+      "wiki": "GOK_白T_カラーラベル比較_v2",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_カラーラベル比較_v2.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_カラーラベル比較_v2.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T ギザギザのラベル",
+      "wiki": "GOK_白T_ギザギザラベル比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_ギザギザラベル比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_ギザギザラベル比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T スポーツ切手",
+      "wiki": "GOK_白T_スポーツ切手比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_スポーツ切手比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_スポーツ切手比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T セピア配色比較",
+      "wiki": "GOK_白T_セピア配色比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_セピア配色比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_セピア配色比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T タイルの縁に光る色",
+      "wiki": "GOK_白T_タイル文字別配色比較_v2",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_タイル文字別配色比較_v2.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_タイル文字別配色比較_v2.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 不透明マット",
+      "wiki": "GOK_白T_原画_不透明マット比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画_不透明マット比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画_不透明マット比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 半ラバーの透け感",
+      "wiki": "GOK_白T_原画_半ラバー透け感比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画_半ラバー透け感比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画_半ラバー透け感比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 柄と色を重ねる",
+      "wiki": "GOK_白T_原画_縁取り縦縞と重ね色_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画_縁取り縦縞と重ね色_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画_縁取り縦縞と重ね色_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 配色比較",
+      "wiki": "GOK_白T_原画配色比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画配色比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_原画配色比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 背面プレビュー",
+      "wiki": "GOK_白T_墨黒透過文字_背面モックアップ_v7",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_墨黒透過文字_背面モックアップ_v7.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_墨黒透過文字_背面モックアップ_v7.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 夕焼けグラデーション",
+      "wiki": "GOK_白T_夕焼けグラデーション比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_夕焼けグラデーション比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_夕焼けグラデーション比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T タイルプリント",
+      "wiki": "GOK_白T_建築タイル比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_建築タイル比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_建築タイル比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 文字ごとの配色",
+      "wiki": "GOK_白T_文字ごとの配色比較_v2",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_文字ごとの配色比較_v2.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_文字ごとの配色比較_v2.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 白T 網点プリント比較",
+      "wiki": "GOK_白T_網点プリント比較_v1",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_網点プリント比較_v1.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/GOK_白T_網点プリント比較_v1.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "GOK 背面グラフィック｜リソグラフ参考30案",
+      "wiki": "GOK_加工グラフィック30案_比較",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/リソグラフ参考30点_加工展開_v2/GOK_加工グラフィック30案_比較.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261225_Tシャツ物撮り/リソグラフ参考30点_加工展開_v2/GOK_加工グラフィック30案_比較.html",
+      "has_md": false
+    },
+    {
+      "date": "2026-12-25",
       "title": "MDグッズ案ストック",
       "wiki": "MDグッズ案ストック_v5",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
       "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/MD/_ai-drafts/MDグッズ案ストック_v5.html",
       "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/MD/_ai-drafts/MDグッズ案ストック_v5.html",
       "has_md": false
     },
     {
-      "date": "2026-12-24",
-      "title": "Hey! Say! JUMP 20周年 グッズ提案",
-      "wiki": "JUMP20_グッズ提案_比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/JUMP20_グッズ提案_比較_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/JUMP20_グッズ提案_比較_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-24",
-      "title": "comparison-source",
-      "wiki": "comparison-source",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/comparison-source.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261127_JUMP/_ai-drafts/20261224_JUMPグッズ提案サイト_v1/comparison-source.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-23",
-      "title": "片寄涼太｜参考ブランド別着用",
-      "wiki": "参考ブランド別着用_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_参考ブランド別着用_v1/参考ブランド別着用_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_参考ブランド別着用_v1/参考ブランド別着用_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-23",
-      "title": "片寄涼太｜春夏の着用とディテール",
-      "wiki": "春夏リファレンス_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/春夏リファレンス_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/春夏リファレンス_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-23",
-      "title": "片寄涼太｜春夏着用案",
-      "wiki": "片寄涼太_春夏着用案_v74",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/片寄涼太_春夏着用案_v74.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_春夏15ブランド_v1/片寄涼太_春夏着用案_v74.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-23",
-      "title": "片寄涼太｜男性着用参考",
-      "wiki": "男性着用参考_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_男性着用資料_v1/男性着用参考_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261223_男性着用資料_v1/男性着用参考_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-23",
-      "title": "片寄涼太 アパレルブランド提案｜エディトリアル案 v7",
-      "wiki": "片寄涼太_アパレルブランド提案_エディトリアル案_v8",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_エディトリアル案_v8.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_エディトリアル案_v8.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-22",
-      "title": "TRIBEにAI開発を依頼するか 判断資料",
-      "wiki": "2026-12-22_TRIBE依頼判断資料_v1",
-      "category": "🤖 CORIN出力（outputs/） 264本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-22_TRIBE依頼判断資料_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/secretary/outputs/2026-12-22_TRIBE依頼判断資料_v1.html",
-      "has_md": true
-    },
-    {
-      "date": "2026-12-22",
-      "title": "片寄涼太_アパレルブランド提案_v91",
-      "wiki": "片寄涼太_アパレルブランド提案_v91",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v91.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_アパレルブランド提案_v91.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-21",
-      "title": "片寄涼太さん レザーバッグとチャーム 20案",
-      "wiki": "レザーバッグとチャーム20案_比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム20案/レザーバッグとチャーム20案_比較_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム20案/レザーバッグとチャーム20案_比較_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-21",
-      "title": "革バッグ×チャーム 実物写真20点",
-      "wiki": "革バッグとチャーム_実物写真20点_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真20点_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真20点_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-21",
-      "title": "革バッグ×チャーム 実物写真40点",
-      "wiki": "革バッグとチャーム_実物写真40点_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真40点_v2.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_レザーバッグとチャーム_実物リファレンス/革バッグとチャーム_実物写真40点_v2.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-21",
-      "title": "革バッグのSNS撮影リファレンス 20点",
-      "wiki": "革バッグ_SNS撮影リファレンス20点_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_革バッグ_SNS撮影リファレンス/革バッグ_SNS撮影リファレンス20点_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261221_革バッグ_SNS撮影リファレンス/革バッグ_SNS撮影リファレンス20点_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-18",
-      "title": "Armillary. お守りジュエリー販売セット10案",
-      "wiki": "Armillary_お守りジュエリー販売セット10案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/AM/_ai-drafts/20261218_お守りジュエリー販売セット/Armillary_お守りジュエリー販売セット10案_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/AM/_ai-drafts/20261218_お守りジュエリー販売セット/Armillary_お守りジュエリー販売セット10案_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-15",
-      "title": "片寄涼太 提案資料 v28とv33の比較 v1",
-      "wiki": "片寄涼太_提案資料_v28とv33の比較_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_提案資料_v28とv33の比較_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_提案資料_v28とv33の比較_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-14",
-      "title": "片寄涼太 アパレルブランド提案 v30",
-      "wiki": "input_v30",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261214_v31_Codex発注/input_v30.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/20261214_v31_Codex発注/input_v30.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-11",
-      "title": "GOD ONLY KNOWS · 27 SPRING",
-      "wiki": "GOK_カラフルグラフィック100案_v1",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261211_カラフルTシャツ100案/GOK_カラフルグラフィック100案_v1.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/GOK/27SPRING/_ai-drafts/20261211_カラフルTシャツ100案/GOK_カラフルグラフィック100案_v1.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-10",
-      "title": "片寄涼太｜LDHブランド提案 BETWEEN HOURS",
-      "wiki": "片寄涼太_LDHブランド提案_BETWEEN-HOURS_v2",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v2.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v2.html",
-      "has_md": false
-    },
-    {
-      "date": "2026-12-10",
-      "title": "片寄涼太｜BETWEEN HOURS v3",
-      "wiki": "片寄涼太_LDHブランド提案_BETWEEN-HOURS_v3",
-      "category": "📁 案件ドラフト（_ai-drafts/） 239本",
-      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v3.html",
-      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/20261209_LDH_アーティストブランド企画/_ai-drafts/片寄涼太_LDHブランド提案_BETWEEN-HOURS_v3.html",
+      "date": "2026-12-25",
+      "title": "切り替えグッズ 実例調査",
+      "wiki": "切り替えグッズ実例調査_v9",
+      "category": "📁 案件ドラフト（_ai-drafts/） 259本",
+      "html_path": "/Users/yuriko/Documents/corin/00_🏢 company/projects/_グッズ調査/_ai-drafts/切り替えグッズ実例調査_v1/切り替えグッズ実例調査_v9.html",
+      "html_url": "file:///Users/yuriko/Documents/corin/00_🏢 company/projects/_グッズ調査/_ai-drafts/切り替えグッズ実例調査_v1/切り替えグッズ実例調査_v9.html",
       "has_md": false
     }
   ],
