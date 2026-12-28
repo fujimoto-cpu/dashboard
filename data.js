@@ -1,13 +1,13 @@
 window.CORIN_DATA = {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "weather": {
     "desc": "Sunny",
-    "temp": "12",
+    "temp": "9",
     "icon": "☀️"
   },
   "letter": {
     "ascii": "  (\\(\\\n(o- .•)❤️\no_(\")(\" )",
-    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はSunny、12度。<br>週末。仕事は把握だけ、自分のために動こ。<br>今日の倉庫から：<strong>Jacq emus</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
+    "html": "<p class='letter-greeting'>ゆりこ！おはよう〜</p><p class='letter-text'>今日はSunny、9度。<br>月曜だね。今週の3つ、決めにいこ。/monday 待ってるよ。<br>今日の倉庫から：<strong>LOEWE</strong> のこと思い出してね。<br>いってらっしゃい！</p><p class='letter-sign'>— CORIN</p>"
   },
   "ai": {
     "summary": "X AIトレンド本日のレポート（HTMLで全10件解説）"
@@ -22,20 +22,20 @@ window.CORIN_DATA = {
     "summary": "• **Claude Mythos Preview — セキュリティ特化AIがゼロデイ脆弱性を数千件発見** — @AnthropicAI<br>• **Claude Excel×PowerPoint 共有コンテキスト機能リリース** — @masahirochaen<br>• **LACMA Art + Tech Lab — アーティスト向け$50Kグラント（締切4/22）** — @AnthropicAI"
   },
   "brand": {
-    "name": "Jacq emus",
-    "tagline": "南フランスのプロヴァンスに根ざした感情的ミニマリズム。19-20歳で独学創業、世界的ラグジュアリーブランドへ成長したSimon Porte Jacquemusの軌跡。",
-    "insight": "感情（ノスタルジア・喜び・光）をビジュアル言語に変換する",
+    "name": "LOEWE",
+    "tagline": "「職人技はLoeweの心臓」——1846年創設、スペイン最古のラグジュアリーハウスがJonathan Andersonのもとでアートとユーモアを武器にラグジュアリーの再定義を続けている。",
+    "insight": "ユーモアをラグジュアリーに導入する",
     "image_url": null,
-    "local_path": "00_🏢 company/secretary/notes/jacquemus-brand-analysis.html"
+    "local_path": "00_🏢 company/secretary/notes/loewe-brand-analysis.html"
   },
   "ip": {
     "url": "https://fujimoto-cpu.github.io/ip-news-reporter/"
   },
   "meadow": {
-    "summary": "🍡 今月のテーマ会: 未企画  /  📖 最新Magazine: 未生成  /  📋 今週のダッシュボード: 更新済み",
+    "summary": "🍡 今月のテーマ会: 未企画  /  📖 最新Magazine: 未生成  /  📋 今週のダッシュボード: /lifeで生成",
     "theme_party_status": "未企画",
     "latest_magazine": null,
-    "this_week_dashboard": true
+    "this_week_dashboard": false
   },
   "oshi": null,
   "collection_stats": null,
